@@ -21,7 +21,7 @@
 		"react-router": "7.9.6"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "1.15.3",
+		"@cloudflare/vite-plugin": "1.70.2",
 		"@cloudflare/workers-types": "^4.20260517.1",
 		"@react-router/dev": "7.9.6",
 		"@tailwindcss/vite": "4.1.17",
